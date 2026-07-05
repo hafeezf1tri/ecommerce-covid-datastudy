@@ -1,0 +1,21 @@
+group_desc,pc1,pc2,cluster_label
+Maintenance and repair of motor vehicles,-1.7776407139009567,1.3935328356033005,High restriction sensitivity
+Non-specialized wholesale trade,-0.6527685405901072,-2.541981919808143,Moderate discretionary/wholesale
+Other specialized wholesale,-0.42955782409983273,-2.2125104461194143,Moderate discretionary/wholesale
+Retail sale in non-specialized stores,1.3754418282096241,1.1419508304745056,Resilient essentials
+Retail sale of automotive fuel in specialized stores,1.053061059001792,0.825167626478972,Resilient essentials
+Retail sale of cultural and recreation goods in specialized stores,-0.5304753009915238,-1.8469354510114173,Moderate discretionary/wholesale
+"Retail sale of food, beverages and tobacco in specialized stores",2.0192878557212697,0.9764267458266441,Resilient essentials
+Retail sale of information and communications equipment in specialized stores,-0.13744803274492476,-1.4596156671373555,Moderate discretionary/wholesale
+Retail sale of other goods in specialized stores,0.22126904860565585,-0.229908027222312,Moderate discretionary/wholesale
+Retail sale of other household equipment in specialized stores,0.25274599184944546,-1.015233876147297,Moderate discretionary/wholesale
+Retail sale via stalls and markets,2.4469476153676335,0.785885874515348,Resilient essentials
+"Retail trade not in stores, stalls or markets",2.8363960001824746,0.14846422042108912,Resilient essentials
+Sale of motor vehicle parts and accessories,-1.9526746090797413,1.273267932226323,High restriction sensitivity
+Sale of motor vehicles,-2.758560670560202,1.1910981884740137,High restriction sensitivity
+"Sale, maintenance and repair of motorcycles and related parts and accessories",-3.503980522486642,1.2836259616224466,High restriction sensitivity
+Wholesale of agricultural raw materials and live animals,3.1011983228184787,1.311274826732605,Resilient essentials
+"Wholesale of food, beverages and tobacco",1.9721664466657525,-0.35976038828208323,Resilient essentials
+Wholesale of household goods,-0.29226900247823223,-0.2746777698257946,Moderate discretionary/wholesale
+"Wholesale of machinery, equipment and supplies",-1.1115782386714368,-1.7253685275935189,Moderate discretionary/wholesale
+Wholesale on a fee or contract basis,-2.1315607128185308,1.3352970307720866,High restriction sensitivity

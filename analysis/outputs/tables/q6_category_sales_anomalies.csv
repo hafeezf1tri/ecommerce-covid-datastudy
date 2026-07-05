@@ -1,0 +1,31 @@
+month,group_desc,covid_phase,retail_sales_rm_million,category_sales_z_score
+2020-04,Non-specialized wholesale trade,MCO 1.0 / CMCO,730.406,-4.605655534012415
+2020-04,Retail sale of cultural and recreation goods in specialized stores,MCO 1.0 / CMCO,1076.481,-3.9569479911027288
+2020-04,"Wholesale of machinery, equipment and supplies",MCO 1.0 / CMCO,2784.045,-3.7578614078181105
+2020-04,Retail sale of other household equipment in specialized stores,MCO 1.0 / CMCO,2903.429,-3.583176413372435
+2020-04,Retail sale of information and communications equipment in specialized stores,MCO 1.0 / CMCO,3036.696,-3.4697443606684213
+2020-04,Retail sale of other goods in specialized stores,MCO 1.0 / CMCO,3806.041,-3.2068752016987014
+2020-05,Other specialized wholesale,MCO 1.0 / CMCO,12738.195,-3.1555048318227032
+2020-04,Other specialized wholesale,MCO 1.0 / CMCO,12878.292,-3.102260259407816
+2020-04,Wholesale of household goods,MCO 1.0 / CMCO,7255.77,-2.8763455492871937
+2020-04,Sale of motor vehicle parts and accessories,MCO 1.0 / CMCO,255.874,-2.6426159606433797
+2020-04,Maintenance and repair of motor vehicles,MCO 1.0 / CMCO,94.397,-2.6241320151116048
+2021-06,Sale of motor vehicles,Full Lockdown / FMCO,349.759,-2.5691486459104835
+2021-06,Sale of motor vehicle parts and accessories,Full Lockdown / FMCO,344.88,-2.555898753703634
+2020-04,"Sale, maintenance and repair of motorcycles and related parts and accessories",MCO 1.0 / CMCO,51.181,-2.546185588056438
+2020-04,Sale of motor vehicles,MCO 1.0 / CMCO,436.328,-2.5348017841528323
+2021-06,Maintenance and repair of motor vehicles,Full Lockdown / FMCO,154.334,-2.5140595249687063
+2021-07,Sale of motor vehicle parts and accessories,National Recovery Plan,388.566,-2.5133361410441544
+2020-04,Wholesale on a fee or contract basis,MCO 1.0 / CMCO,694.498,-2.5077177842621032
+2021-06,"Sale, maintenance and repair of motorcycles and related parts and accessories",Full Lockdown / FMCO,76.327,-2.47894200110743
+2021-07,Maintenance and repair of motor vehicles,National Recovery Plan,177.056,-2.472331258271559
+2020-05,"Wholesale of machinery, equipment and supplies",MCO 1.0 / CMCO,3404.923,-2.4047222959639667
+2020-04,Retail sale of automotive fuel in specialized stores,MCO 1.0 / CMCO,1546.75,-2.3944553808491795
+2020-05,Retail sale of information and communications equipment in specialized stores,MCO 1.0 / CMCO,3551.284,-2.3144188905141263
+2021-07,"Sale, maintenance and repair of motorcycles and related parts and accessories",National Recovery Plan,145.402,-2.2942267076809313
+2021-06,Wholesale on a fee or contract basis,Full Lockdown / FMCO,717.718,-2.272895107993043
+2020-04,"Wholesale of food, beverages and tobacco",MCO 1.0 / CMCO,9133.553,-2.257313909304712
+2021-07,Sale of motor vehicles,National Recovery Plan,1311.939,-2.1873969398034854
+2021-08,"Sale, maintenance and repair of motorcycles and related parts and accessories",National Recovery Plan,217.376,-2.1017591213026643
+2021-07,Wholesale on a fee or contract basis,National Recovery Plan,737.232,-2.0755510207960377
+2022-12,"Retail sale of food, beverages and tobacco in specialized stores",Endemic Transition,3547.843,2.0567201303714033

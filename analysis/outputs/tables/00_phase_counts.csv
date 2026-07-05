@@ -1,0 +1,11 @@
+covid_phase,rows,months
+Pre-MCO / MCO Start,20,1.0
+MCO 1.0 / CMCO,40,2.0
+RMCO,80,4.0
+Targeted CMCO,60,3.0
+MCO 2.0,60,3.0
+Mixed Restrictions / MCO 3.0,40,2.0
+Full Lockdown / FMCO,20,1.0
+National Recovery Plan,80,4.0
+Reopening / NRP Phase 4,100,5.0
+Endemic Transition,180,9.0
